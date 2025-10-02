@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeguridadDigitalSimple - Guías prácticas de ciberseguridad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">SeguridadDigitalSimple</div>
+                <ul class="nav-links">
+                    <li><a href="#riesgos">Riesgos</a></li>
+                    <li><a href="#contrasenas">Contraseñas</a></li>
+                    <li><a href="#phishing">Phishing</a></li>
+                    <li><a href="#vpn">VPN</a></li>
+                    <li><a href="#practicas">Buenas Prácticas</a></li>
+                    <li><a href="#recursos">Recursos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span>☰</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Protege tu vida digital de forma simple</h1>
+            <p>Guías prácticas en lenguaje claro para usuarios no técnicos. Aprende a proteger tus datos y dispositivos sin necesidad de ser un experto.</p>
+            <a href="#riesgos" class="btn">Comenzar a aprender</a>
+        </div>
+    </section>
+
+    <section id="riesgos">
+        <div class="container">
+            <h2 class="section-title">Principales riesgos digitales</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Phishing</h3>
+                        <p>Estafas para robar datos personales y financieros mediante mensajes que imitan entidades confiables.</p>
+                        <ul class="risks-list">
+                            <li>Correos falsos de bancos o servicios</li>
+                            <li>Mensajes urgentes pidiendo datos</li>
+                            <li>Enlaces a sitios web fraudulentos</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Robo de identidad</h3>
+                        <p>Cuando alguien obtiene y utiliza tus datos personales sin autorización.</p>
+                        <ul class="risks-list">
+                            <li>Suplantación para compras o fraudes</li>
+                            <li>Acceso no autorizado a cuentas</li>
+                            <li>Uso de información personal</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Malware y Ransomware</h3>
+                        <p>Software malicioso que daña dispositivos o bloquea acceso a cambio de rescate.</p>
+                        <ul class="risks-list">
+                            <li>Virus que roban información</li>
+                            <li>Programas que secuestran archivos</li>
+                            <li>Ataques que dañan el funcionamiento</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Ciberacoso</h3>
+                        <p>Acoso digital especialmente dirigido a menores a través de internet.</p>
+                        <ul class="risks-list">
+                            <li>Grooming por parte de adultos</li>
+                            <li>Acoso entre menores</li>
+                            <li>Difusión de información privada</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contrasenas" style="background-color: #f5f5f5;">
+        <div class="container">
+            <h2 class="section-title">Cómo crear contraseñas seguras</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Longitud adecuada</h3>
+                        <p>Usa contraseñas de al menos 10-12 caracteres. Cuanto más larga, más segura.</p>
+                        <div class="highlight">
+                            <p>Ejemplo: <strong>AzulCielo7!Estrella</strong> (19 caracteres)</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Complejidad</h3>
+                        <p>Combina mayúsculas, minúsculas, números y símbolos.</p>
+                        <div class="highlight">
+                            <p>Ejemplo: <strong>M1@rtenez2024!</strong> en lugar de <strong>martinez2024</strong></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Evita lo obvio</h3>
+                        <p>No uses información personal, secuencias simples o palabras comunes.</p>
+                        <div class="highlight">
+                            <p>Evita: <strong>123456, password, fecha nacimiento, nombre mascota</strong></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>No reutilizar</h3>
+                        <p>Usa contraseñas diferentes para cada cuenta importante.</p>
+                        <div class="highlight">
+                            <p>Crea una "fórmula" personal: <strong>FB-M1@rtenez2024!</strong> para Facebook, <strong>GM-M1@rtenez2024!</strong> para Gmail</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="phishing">
+        <div class="container">
+            <h2 class="section-title">Guía práctica: Cómo identificar phishing</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Señales de alerta</h3>
+                        <ul class="tips-list">
+                            <li>Saludo impersonal ("Estimado cliente")</li>
+                            <li>Errores ortográficos o gramaticales</li>
+                            <li>URLs que no coinciden con el sitio oficial</li>
+                            <li>Tono de urgencia ("Su cuenta será cerrada")</li>
+                            <li>Solicitud de datos personales o financieros</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Qué hacer si recibes un correo sospechoso</h3>
+                        <ul class="tips-list">
+                            <li>No hagas clic en enlaces ni descargues archivos</li>
+                            <li>Verifica directamente con la empresa (no uses los contactos del mensaje)</li>
+                            <li>Revisa la dirección del remitente con cuidado</li>
+                            <li>Reporta el mensaje como phishing</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Si caíste en phishing</h3>
+                        <ul class="tips-list">
+                            <li>Desconecta internet inmediatamente</li>
+                            <li>Cambia todas tus contraseñas</li>
+                            <li>Revisa actividad reciente en tus cuentas</li>
+                            <li>Contacta a tu banco si compartiste datos financieros</li>
+                            <li>Escanea tu dispositivo con antivirus</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vpn" style="background-color: #f5f5f5;">
+        <div class="container">
+            <h2 class="section-title">VPN explicado de forma simple</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>¿Qué es una VPN?</h3>
+                        <p>Una Red Privada Virtual (VPN) crea un "túnel seguro" entre tu dispositivo e internet, protegiendo tu conexión.</p>
+                        <div class="highlight">
+                            <p>Imagina que es un tubo privado por el que viaja tu información, invisible para los demás.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>¿Cómo te protege?</h3>
+                        <ul class="tips-list">
+                            <li><strong>Cifra tu información:</strong> Convierte tus datos en código ilegible para otros</li>
+                            <li><strong>Oculta tu IP:</strong> Esconde tu ubicación y dirección en internet</li>
+                            <li><strong>Protege en redes públicas:</strong> Es esencial cuando usas WiFi en cafés o aeropuertos</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>¿Cuándo usar VPN?</h3>
+                        <ul class="tips-list">
+                            <li>Al conectarte a redes WiFi públicas</li>
+                            <li>Para acceder a contenido con restricciones geográficas</li>
+                            <li>Al realizar transacciones bancarias en línea</li>
+                            <li>Si necesitas privacidad adicional en internet</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="practicas">
+        <div class="container">
+            <h2 class="section-title">Mejores prácticas para proteger tus datos</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Protección básica de dispositivos</h3>
+                        <ul class="tips-list">
+                            <li>Usa contraseñas, PIN o biometría para bloquear dispositivos</li>
+                            <li>Activa el borrado remoto en caso de pérdida o robo</li>
+                            <li>No dejes dispositivos desatendidos en lugares públicos</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Mantenimiento preventivo</h3>
+                        <ul class="tips-list">
+                            <li>Mantén actualizado el sistema operativo y aplicaciones</li>
+                            <li>Actualiza el firmware de tu router regularmente</li>
+                            <li>Realiza copias de seguridad periódicas de tus archivos importantes</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Seguridad en redes</h3>
+                        <ul class="tips-list">
+                            <li>Cambia la contraseña predeterminada de tu WiFi</li>
+                            <li>Apaga tu red WiFi cuando no la uses por largos periodos</li>
+                            <li>Usa cifrado WPA2 o WPA3 en tu router</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Herramientas de seguridad</h3>
+                        <ul class="tips-list">
+                            <li>Instala un antivirus confiable y mantenlo actualizado</li>
+                            <li>Activa el firewall de tu sistema operativo</li>
+                            <li>Considera usar un administrador de contraseñas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recursos" class="resources">
+        <div class="container">
+            <h2 class="section-title">Recursos adicionales</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Consulta estas fuentes confiables para ampliar tu conocimiento sobre ciberseguridad:</p>
+            
+            <div class="resource-links">
+                <a href="https://www.osi.es/es" target="_blank">Oficina de Seguridad del Internauta (OSI) - España</a>
+                <a href="https://www.ciberseguridad.gob.mx/" target="_blank">Estrategia Nacional de Ciberseguridad - México</a>
+                <a href="https://www.argentina.gob.ar/jefatura/innovacion-publica/seguridad-informatica" target="_blank">Seguridad Informática - Argentina</a>
+                <a href="https://www.kaspersky.com/resource-center" target="_blank">Centro de Recursos de Kaspersky</a>
+                <a href="https://www.getsafeonline.org/" target="_blank">Get Safe Online (Recursos en inglés)</a>
+                <a href="https://staysafeonline.org/online-safety-privacy-basics/" target="_blank">Stay Safe Online</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div class="container">
+            <h2 class="section-title">¿Tienes preguntas o sugerencias?</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Tu feedback es importante para mejorar este recurso educativo.</p>
+            
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>SeguridadDigitalSimple - Proyecto educativo para usuarios no técnicos</p>
+            <p>Desarrollado por Dalma Abigail Loncoman Fuentes - 4°2 C.S</p>
+            <p>Profesor: Pablo Sepúlveda</p>
+            <p>© 2025 - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+        
+        // Formulario de contacto
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias por tu mensaje! Te responderemos pronto.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
